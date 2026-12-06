@@ -46,6 +46,8 @@ Cała aplikacja webowa Wordle po polsku jest dostępna dopiero po zalogowaniu si
 - W przypadku remisu w rankingu wyżej znajduje się użytkownik, który wcześniej osiągnął dany wynik.
 - Licznik użytkowników zalogowanych online.
 
+![Diagram przypadków użycia](Diagramy/UseCase.jpg)
+
 1.1 Rejestracja
 
 Opis i przebieg: Użytkownik zakłada nowe konto w systemie, podając wymagane dane nazwę użytkownika i hasło, które są weryfikowane po stronie backendu.
@@ -180,4 +182,5 @@ Przykład: Ustawiono timer 20 sekund na próbę, użytkownik nie zdąży zatwier
   * [Spring Guides](https://spring.io/guides/)
   * [The Modern JavaScript Tutorial (javascript.info)](https://javascript.info/)
   * [web.dev — Learn HTML, CSS & JavaScript](https://web.dev/learn)
+
 
