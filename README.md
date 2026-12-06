@@ -55,6 +55,7 @@ Wyjątki: zajęty login, puste pole loginu lub hasła albo przekroczenie maksyma
 Przykład: nowy gracz rejestruje konto "player" i wpisuje nie zbyt długie hasło i od razu może zalogować się na swój profil.
 
 1.2 Logowanie
+
 Opis i przebieg: Użytkownik uwierzytelnia się w aplikacji (loginem i hasłem), aby uzyskać dostęp do funkcji przypisanych do konta.
 
 Wyjątki: puste pola, błędny login lub hasło albo przekroczenie maksymalnej długości kończy się odmową logowania i czytelnym komunikatem.
