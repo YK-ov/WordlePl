@@ -36,6 +36,10 @@ render.com
 Aplikacja Wordle po polsku udostępnia grę słowną po polsku z obsługą kont użytkowników, statystyk, rankingów, podglądu liczby zalogowanych graczy oraz łączeniem trybów trudności przed rozpoczęciem partii
 Cała aplikacja webowa Wordle po polsku jest dostępna dopiero po zalogowaniu się. W przeciwnym razie użytkownik widzi tylko ekran logowania oraz rejestracji
 
+### Diagram przypadków użycia
+
+![Diagram przypadków użycia](Diagramy/UseCase.jpg)
+
 ### Moduł 1 – Użytkownicy i statystyki
 
 - Rejestracja i logowanie użytkowników.
@@ -45,8 +49,6 @@ Cała aplikacja webowa Wordle po polsku jest dostępna dopiero po zalogowaniu si
   - ranking według liczby wygranych gier.
 - W przypadku remisu w rankingu wyżej znajduje się użytkownik, który wcześniej osiągnął dany wynik.
 - Licznik użytkowników zalogowanych online.
-
-![Diagram przypadków użycia](Diagramy/UseCase.jpg)
 
 1.1 Rejestracja
 
