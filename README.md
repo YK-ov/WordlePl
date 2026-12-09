@@ -120,7 +120,7 @@ Przykład: Użytkownik klika przycisk rozpoczęcia gry z domyślnymi ustawieniam
 
 Opis i przebieg: W rozpoczętej partii użytkownik wpisuje i zatwierdza kolejne słowo, a system sprawdza poprawność próby, ocenia litery względem hasła i aktualizuje stan rozgrywki (wygrana, przegrana lub kolejna próba).
 
-Wyjątki: Słowo o niezgodnej długości, nieobecne w słowniku lub puste pole powoduje odrzucenie próby z komunikatem błędu bez utraty tury (chyba że zadziała limit czasu timera).
+Wyjątki: Słowo nieobecne w słowniku lub puste pole powoduje odrzucenie próby z komunikatem błędu bez utraty tury (chyba że zadziała limit czasu timera).
 
 Przykład: Użytkownik wpisuje słowo "słowo" i zatwierdza próbę, później system ocenia dopasowanie liter i przechodzi do kolejnego kroku.
 
