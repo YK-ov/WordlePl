@@ -62,13 +62,13 @@ Przykład: nowy gracz rejestruje konto "player" i wpisuje nie zbyt długie hasł
 
 Opis i przebieg: Użytkownik uwierzytelnia się w aplikacji (loginem i hasłem), aby uzyskać dostęp do funkcji przypisanych do konta.
 
-Wyjątki: puste pola, błędny login lub hasło albo przekroczenie maksymalnej długości kończy się odmową logowania i czytelnym komunikatem.
+Wyjątki: puste pola, błędny login lub hasło kończy się odmową logowania i czytelnym komunikatem.
 
 Przykład: Użytkownik "player" podaje poprawne dane logowania i przechodzi do widoku głównego panelu gry.
 
 1.3 Przeglądanie własnych statystyk
 
-Opis i przebieg: Użytkownik widzi podsumowanie swoich rozegranych partii (liczbę gier, wygranych, serię wygranycych, liczbę prób na partię), aktualizowane po zakończeniu rozgrywki.
+Opis i przebieg: Użytkownik widzi podsumowanie swoich rozegranych partii (liczbę gier, wygranych, liczbę prób na partię), aktualizowane po zakończeniu rozgrywki.
 
 Wyjątki: Brak zapisanych partii (przykład: na nowym koncie) skutkuje wyświetleniem zerowych wartości początkowych.
 
