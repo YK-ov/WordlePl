@@ -96,7 +96,7 @@ Opis i przebieg: Użytkownik widzi aktualną liczbę zalogowanych graczy, odświ
 
 Wyjątki: Zanik połączenia sieciowego lub nagłe zamknięcie karty mogą spowodować niewielkie opóźnienie aktualizacji licznika.
 
-Przykład: Gdy zalogowanych jest 12 osób i dołącza 13. zalogowany gracz, licznik aktualizuje się do wartości 13.
+Przykład: Gdy zalogowanych jest 12 osób i dołącza 13 gracz, licznik aktualizuje się do wartości 13.
 
 ### Moduł 2 – Rozgrywka
 
