@@ -138,7 +138,7 @@ Opis i przebieg: W trybie aktywnym przy ocenie próby losowo wybrana litera z wp
 
 Wyjątki: Jeśli próba jest niepoprawna (brak w słowniku), system odrzuca próbę i nie zużywa ukrytej podpowiedzi na błędny wpis.
 
-Przykład: Przy 5-literowym słowie "mosty" litera na 3. pozycji („s”) nie otrzymuje podpowiedzi, podczas gdy pozostałe litery pokazują normalny wynik.
+Przykład: Przy 5-literowym słowie "mosty" litera na 3 pozycji („s”) nie otrzymuje podpowiedzi, podczas gdy pozostałe litery pokazują normalny wynik.
 
 2.5 Tryb zmniejszenia zakresu widoczności
 
