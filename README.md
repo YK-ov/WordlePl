@@ -80,7 +80,7 @@ Opis i przebieg: Użytkownik przegląda listę graczy posortowanych według najw
 
 Wyjątki: Brak danych w rankingu skutkuje czytelnym komunikatem o braku wyników, a przy remisie w liczbie rozegranych gier wyższe miejsce zajmuje gracz, który osiągnął tę liczbę jako pierwszy.
 
-Przykład: Dwóch graczy ma po 50 rozegranych gier — wyżej plasuje się ten, kto jako pierwszy osiągnął 50. partię.
+Przykład: Dwóch graczy ma po 50 rozegranych gier wyżej na rankingu będzię ten, kto jako pierwszy osiągnął 50 partię.
 
 1.5 Przeglądanie rankingu liczby wygranych
 
